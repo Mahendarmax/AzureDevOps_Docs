@@ -86,15 +86,3 @@ steps:
       ]
 ```
 
-## ⚙️ Requirements
-
--   Azure Service Connection with **Contributor** role\
--   Logic App Standard must already exist in Azure\
--   Install marketplace extension:\
-    *Azure Logic Apps (Standard) DevOps Tasks*
-
-## 🎯 Benefits
-
--   Fully automated deployment\
--   Deploys workflows + API connections\
--   Uses ZIP-based reliable deployment
