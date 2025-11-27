@@ -119,7 +119,11 @@ appSettings: |
 - Blob used? → Use blob URL
 - No Blob? → Use "1"
 
+So basically:
 
+Without Blob: ZIP goes directly to the app’s storage.
+
+With Blob: ZIP goes to Blob first and the app runs from there.
 
 
 
