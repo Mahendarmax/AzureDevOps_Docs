@@ -86,3 +86,64 @@ steps:
       ]
 ```
 
+
+## 🚀 Pipeline Stages — Short & Clear Explanation
+
+### 1️⃣ Build Stage — `AzureLogicAppsStandardBuild@0`
+**Purpose:**
+- Compiles the Logic App Standard project and prepares it for deployment.
+
+**Why Needed:**
+- Logic Apps Standard runs on Azure Functions runtime.
+- Workflows must be built & packaged before deployment.
+
+**What It Produces:**
+- A build folder
+- A ZIP package used for release
+- Updated workflow parameters
+
+### 2️⃣ Connections Deployment — `AzureLogicAppsStandardConnectionsDeployment@0`
+**Purpose:**
+- Deploys or updates the API Connections (e.g., Office 365, SQL, Service Bus).
+
+**Why Needed:**
+- Logic App workflows depend on connection references.
+- Without deploying connections first → your Logic App will fail at runtime.
+
+**What It Deploys:**
+- `connections.json`
+- `connections.parameters.json`
+- Creates/updates API connections inside Azure
+
+### 3️⃣ Release Stage — `AzureLogicAppsStandardRelease@0`
+**Purpose:**
+- Deploys the final ZIP package into the Logic App Standard App.
+
+**Why Needed:**
+- Pushes your compiled workflows into Azure and updates the application runtime.
+
+**What It Does:**
+- Deploys ZIP package
+- Updates workflows
+- Applies app settings
+- Finalizes deployment on Azure Function-based Logic App
+
+---
+
+## 📦 Pipeline Flow Summary
+
+```
+BUILD  →  CONNECTION DEPLOY  →  RELEASE
+```
+
+**Steps:**
+1. Build Logic App project
+2. Deploy API connections
+3. Deploy Logic App runtime package
+
+**This ensures:**
+- Your workflows compile correctly
+- Your API connections are configured
+- Your Logic App deploys smoothly to Azure
+
+
