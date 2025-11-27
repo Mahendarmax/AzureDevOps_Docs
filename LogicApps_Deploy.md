@@ -87,6 +87,42 @@ steps:
 ```
 
 
+## 📝 Note on `WEBSITE_RUN_FROM_PACKAGE`
+
+**If using Blob Storage:**
+```yaml
+appSettings: |
+  [
+    {
+      "name": "WEBSITE_RUN_FROM_PACKAGE",
+      "value": "https://<storage-account>.blob.core.windows.net/<container>/<package>.zip?<SAS-token>"
+    }
+  ]
+```
+- App runs directly from Blob Storage.
+- Best for production, multiple slots, fast deployments, and rollback.
+
+**If NOT using Blob Storage:**
+```yaml
+appSettings: |
+  [
+    {
+      "name": "WEBSITE_RUN_FROM_PACKAGE",
+      "value": "1"
+    }
+  ]
+```
+- Package is uploaded directly to App Service.
+- Simple for small apps or testing, slower for large packages.
+
+**Summary:**
+- Blob used? → Use blob URL
+- No Blob? → Use "1"
+
+
+
+
+
 ## 🚀 Pipeline Stages — Short & Clear Explanation
 
 ### 1️⃣ Build Stage — `AzureLogicAppsStandardBuild@0`
