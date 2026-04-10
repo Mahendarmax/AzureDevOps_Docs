@@ -1,333 +1,433 @@
-🗺️ YOUR COMPLETE CERTIFICATION ROADMAP
-📅 Master Timeline Overview (18–24 Months)
-Phase 1 ▶ AWS Security Specialty          (Months 1–3)
-Phase 2 ▶ Microsoft AZ-500                (Months 3–5)
-Phase 3 ▶ CCSP (ISC)²                     (Months 5–8)
-Phase 4 ▶ Certified DevSecOps Pro (CDP)   (Months 8–11)
-Phase 5 ▶ AI & Prompt Engineering Certs   (Months 11–14)
-Phase 6 ▶ CISSP                           (Months 14–20)
-💡 Tip: You can overlap phases where comfortable. Each phase includes buffer time for work-life balance.
+# 🗺️ AWS Solutions Architect – Associate (SAA-C03) | Complete Roadmap & Study Guide
 
-🔷 PHASE 1: AWS Certified Security – Specialty (SCS-C03)
-⏱ Duration: 8–10 weeks | ~10–15 hrs/week
+> **A comprehensive, week-by-week certification roadmap covering all 4 exam domains, key AWS services, study resources, and pro tips to pass the SAA-C03 exam.**
 
-Exam Details
-Detail	Info
-Questions	65 (MCQ, multiple response, ordering, matching)
-Duration	170 minutes
-Passing Score	750/1000
-Cost	~$300 USD
-Prerequisite	2+ years hands-on AWS security experience
-Exam Domains
-Domain	Weight
-Identity & Access Management	20%
-Infrastructure Security	18%
-Data Protection	18%
-Detection & Monitoring	16%
-Incident Response	14%
-Security Foundations & Governance	14%
-Week-by-Week Study Plan
-📘 Weeks 1–2: Foundation & Detection
+![AWS Badge](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Exam Code](https://img.shields.io/badge/Exam-SAA--C03-232F3E?style=for-the-badge)
+![Duration](https://img.shields.io/badge/Study_Plan-8_Weeks-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
- Download & review the official AWS exam guide
- Read AWS Security Whitepapers (Shared Responsibility Model, Well-Architected Security Pillar)
- Enroll in Stephane Maarek's AWS Security Specialty course (Udemy)
- Study: CloudTrail, GuardDuty, Security Hub, CloudWatch, VPC Flow Logs
-📘 Weeks 3–4: IAM & Infrastructure Security
+---
 
- Deep dive: IAM Policies, Roles, Federation, AWS Organizations, SCPs, Identity Center
- Study: VPC security, WAF, Shield, Network Firewall
- Hands-on Labs: Configure IAM policies, set up Security Hub, create VPC security rules
-📘 Weeks 5–6: Data Protection & Governance
+## 📑 Table of Contents
 
- Master: KMS, Secrets Manager, ACM, Macie, encryption (at rest & in transit)
- Study: Control Tower, Audit Manager, Compliance frameworks
- Hands-on Labs: Implement encryption with KMS, configure Macie for data discovery
-📘 Weeks 7–8: Incident Response & Practice
+- [Exam Overview](#-exam-overview)
+- [Exam Domains & Weights](#-exam-domains--weights)
+- [Domain 1: Design Secure Architectures (30%)](#-domain-1-design-secure-architectures-30)
+- [Domain 2: Design Resilient Architectures (26%)](#-domain-2-design-resilient-architectures-26)
+- [Domain 3: Design High-Performing Architectures (24%)](#-domain-3-design-high-performing-architectures-24)
+- [Domain 4: Design Cost-Optimized Architectures (20%)](#-domain-4-design-cost-optimized-architectures-20)
+- [8-Week Study Roadmap](#-8-week-study-roadmap)
+- [Essential AWS Services Cheat Sheet](#-essential-aws-services-cheat-sheet)
+- [Recommended Resources](#-recommended-resources)
+- [Tips for Success](#-tips-for-success)
+- [Roadmap Timeline Visual](#-roadmap-timeline-visual)
+- [Sources](#-sources)
 
- Study: Incident Response Plans, Security Events, Forensics, Detective
- Study: Amazon Bedrock security & AI guardrails (new topic!)
- Take Tutorial Dojo Practice Exams (2–3 full-length)
- Review all weak areas
-📘 Weeks 9–10: Final Prep & Exam
+---
 
- Simulate full exam under timed conditions
- Last-minute review of all 6 domains
- TAKE THE EXAM ✅
-Key Resources
-Resource	Type
-Stephane Maarek's Course (Udemy)	Video Course
-Tutorial Dojo Practice Exams	Practice Tests
-AWS Security Hub Workshop	Hands-on Lab
-AWS Security Blog	Stay Updated
-GitHub Study Guide	Community Notes
-🔷 PHASE 2: Microsoft AZ-500 (Azure Security Engineer Associate)
-⏱ Duration: 8 weeks | ~10–12 hrs/week
+## 📋 Exam Overview
 
-Exam Details
-Detail	Info
-Format	MCQ, scenario-based, hands-on labs in Azure portal
-Prerequisite	Azure admin experience (AZ-104 level knowledge helpful)
-Cost	~$165 USD
-⚠️ Note	AZ-500 retires August 31, 2026 — plan accordingly!
-Exam Domains
-Domain	Weight
-Manage Identity & Access	25–30%
-Manage Security Operations	25–30%
-Secure Networking	20–25%
-Secure Compute, Storage & Databases	20–25%
-Week-by-Week Study Plan
-📘 Weeks 1–2: Identity & Access Management
+| Detail | Info |
+| --- | --- |
+| **Exam Code** | SAA-C03 |
+| **Questions** | 65 (50 scored + 15 unscored) |
+| **Duration** | 130 minutes |
+| **Passing Score** | 720 / 1000 |
+| **Format** | Multiple choice & multiple response |
+| **Cost** | ~$150 USD |
+| **Prerequisite** | 1+ year hands-on AWS experience (recommended, not required) |
+| **Delivery** | Pearson VUE test center or online proctored |
 
- Study: Azure AD (Entra ID), PIM, Conditional Access, MFA, RBAC
- Enroll in Microsoft Learn AZ-500 modules
- Hands-on: Configure Conditional Access policies, set up PIM
-📘 Weeks 3–4: Networking & Security Operations
+---
 
- Study: NSGs, Azure Firewall, DDoS Protection, VPN, Private Link
- Study: Microsoft Sentinel, Defender for Cloud, threat intelligence, alerts
- Hands-on: Deploy Azure Firewall, configure Sentinel rules
-📘 Weeks 5–6: Compute, Storage & Database Security
+## 📊 Exam Domains & Weights
 
- Study: VM encryption, container security, SQL security, Key Vault, Managed Identities
- Study: Microsoft Cloud Security Benchmark (MCSB)
- Hands-on: Encrypt VMs, configure Key Vault, secure storage accounts
-📘 Week 7: Practice & Review
+| # | Domain | Weight |
+| --- | --- | --- |
+| 1 | **Design Secure Architectures** | **30%** |
+| 2 | **Design Resilient Architectures** | **26%** |
+| 3 | **Design High-Performing Architectures** | **24%** |
+| 4 | **Design Cost-Optimized Architectures** | **20%** |
 
- Take Microsoft official practice exams
- Try third-party tests (Whizlabs, MeasureUp)
- Review weak areas across all domains
-📘 Week 8: Final Prep & Exam
+```text
+📊 Domain Weight Distribution
 
- 2–3 full mock exams in timed conditions
- Final review of all domains
- TAKE THE EXAM ✅
-Key Resources
-Resource	Type
-Microsoft Learn – AZ-500 Study Guide	Official Modules
-LinkedIn Learning / Pluralsight	Video Courses
-Whizlabs / MeasureUp	Practice Tests
-Azure Free Tier	Hands-on Labs
-🔷 PHASE 3: CCSP – Certified Cloud Security Professional (ISC)²
-⏱ Duration: 12 weeks | ~10–15 hrs/week
+Design Secure Architectures       ████████████████████████████████ 30%
+Design Resilient Architectures    ██████████████████████████       26%
+Design High-Performing Arch.      ████████████████████████         24%
+Design Cost-Optimized Arch.       ████████████████████             20%
+```
 
-Exam Details
-Detail	Info
-Questions	125–150 (MCQ)
-Duration	3–4 hours
-Passing Score	700/1000
-Cost	~$599 USD
-Prerequisite	5 yrs IT experience (3 in security, 1 in cloud)
-Exam Domains
-Domain	Weight
-Cloud Data Security	20%
-Cloud Concepts, Architecture & Design	17%
-Cloud Platform & Infrastructure Security	17%
-Cloud Application Security	17%
-Cloud Security Operations	16%
-Legal, Risk & Compliance	13%
-Week-by-Week Study Plan
-📘 Weeks 1–2: Cloud Concepts, Architecture & Design
+---
 
- Study: IaaS/PaaS/SaaS models, Shared Responsibility, cloud reference architectures
- Read: ISC² Official CCSP Study Guide (Chapters 1–2)
-📘 Weeks 3–4: Cloud Data Security (highest weight — focus here!)
+## 🔷 Domain 1: Design Secure Architectures (30%)
 
- Study: Data lifecycle, classification, encryption, DLP, tokenization
- Practice: Data protection scenarios
-📘 Weeks 5–6: Platform & Infrastructure Security
+> ⚠️ **HIGHEST PRIORITY** — This is the most heavily weighted domain and the #1 reason candidates fail. Invest the most time here.
 
- Study: Virtualization security, network security, business continuity, DR
- Cross-reference with your AWS/Azure knowledge
-📘 Weeks 7–8: Cloud Application Security
+| Area | Services / Concepts |
+| --- | --- |
+| **IAM** | Users, Groups, Roles, Policies, Permission Boundaries, Policy Evaluation Logic, Cross-Account Access |
+| **Identity Federation** | SAML 2.0, Web Identity Federation, AWS IAM Identity Center (SSO), Amazon Cognito |
+| **VPC Security** | Security Groups vs. NACLs, VPC Endpoints (Gateway & Interface), AWS PrivateLink |
+| **Network Security** | AWS WAF, AWS Shield (Standard & Advanced), AWS Network Firewall, Firewall Manager |
+| **Data Protection** | AWS KMS (CMKs, key rotation), CloudHSM, ACM (certificates), S3 encryption (SSE-S3, SSE-KMS, SSE-C), SSL/TLS |
+| **Monitoring & Compliance** | AWS CloudTrail, AWS Config, Amazon GuardDuty, Amazon Macie |
+| **Core Principles** | Least Privilege, Shared Responsibility Model, Defense in Depth |
 
- Study: Secure SDLC, DevSecOps, API security, cloud-native app security
- Connect this to your DevOps experience
-📘 Week 9: Cloud Security Operations
+### 🔑 Key Concepts to Master
 
- Study: Monitoring, logging, incident response, operational controls
-📘 Weeks 10–11: Legal, Risk & Compliance (tricky — don't underestimate!)
+- **IAM Policy Evaluation Logic** — understand explicit deny, implicit deny, and allow
+- **Encryption at Rest vs. In Transit** — know which services support which methods
+- **Security Groups vs. NACLs** — stateful vs. stateless, allow/deny rules
+- **VPC Endpoints** — Gateway (S3, DynamoDB) vs. Interface (everything else)
 
- Study: GDPR, HIPAA, legal frameworks, governance, audit, contracts
- Flashcards for legal terms and frameworks
-📘 Week 12: Review & Exam
+---
 
- Full-length practice exams (2–3 minimum)
- Review weak domains
- TAKE THE EXAM ✅
-Key Resources
-Resource	Type
-ISC² Official CCSP Study Guide	Textbook
-ISC² Official CCSP CBK Reference	Reference
-ISC² Self-Study Hub	Flashcards, Study Groups
-Cybrary / Pluralsight	Video Courses
-ExamCert CCSP Study Plan	Community Guide
-🔷 PHASE 4: Certified DevSecOps Professional (CDP)
-⏱ Duration: 8–10 weeks | ~10–12 hrs/week
+## 🔷 Domain 2: Design Resilient Architectures (26%)
 
-What Makes CDP Different
-This is a hands-on, practical certification — you'll build, break, and fix real CI/CD security pipelines!
+| Area | Services / Concepts |
+| --- | --- |
+| **High Availability** | Multi-AZ deployments, Multi-Region strategies, Elastic Load Balancing (ALB, NLB, GWLB), Auto Scaling Groups |
+| **Disaster Recovery** | Backup & Restore, Pilot Light, Warm Standby, Active-Active; RTO/RPO analysis |
+| **Decoupling** | Amazon SQS, Amazon SNS, Amazon EventBridge, AWS Step Functions |
+| **Serverless** | AWS Lambda, API Gateway, DynamoDB (Global Tables, DAX), S3 Event Triggers |
+| **Storage Resilience** | EBS Snapshots, S3 Versioning & Cross-Region Replication, AWS Backup, RDS/Aurora Multi-AZ & Read Replicas |
+| **Containers** | Amazon ECS, EKS, AWS Fargate (basics) |
 
-Step-by-Step Preparation
-📘 Weeks 1–2: Foundation
+### 🔑 Key Concepts to Master
 
- Brush up: Linux, Git, Python/Bash scripting
- Review: CI/CD concepts (Jenkins, GitHub Actions, GitLab CI/CD)
- Understand: DevSecOps principles & "Security as Code"
-📘 Weeks 3–4: Security Tool Integration
+- **DR Strategies** — know the cost vs. recovery time tradeoffs for each pattern
+- **RTO vs. RPO** — Recovery Time Objective vs. Recovery Point Objective
+- **Loose Coupling** — when to use SQS vs. SNS vs. EventBridge
+- **Multi-AZ vs. Multi-Region** — understand when each is appropriate
 
- Learn & practice:
-SAST (Static Analysis): SonarQube, Semgrep
-DAST (Dynamic Analysis): OWASP ZAP
-SCA (Software Composition Analysis): Trivy, Snyk
- Hands-on: Integrate these tools into a CI/CD pipeline
-📘 Weeks 5–6: Container & IaC Security
+---
 
- Study: Docker image scanning, Kubernetes security
- Study: Infrastructure as Code security (Terraform, Ansible)
- Hands-on: Scan Docker images, write secure Terraform configs
-📘 Weeks 7–8: Cloud Security Automation & Compliance
+## 🔷 Domain 3: Design High-Performing Architectures (24%)
 
- Study: AWS/Azure security automation, CIS Benchmarks
- Implement: Continuous security monitoring & alerting
- Practice: Compliance automation frameworks
-📘 Weeks 9–10: Practice Labs & Exam
+| Area | Services / Concepts |
+| --- | --- |
+| **Compute** | EC2 Instance Types & Families, Placement Groups, Lambda, Elastic Beanstalk, ECS/EKS |
+| **Storage Performance** | S3 performance optimization, EBS Volume Types (gp3, io2, st1, sc1), Instance Store, Amazon EFS, Amazon FSx |
+| **Database** | RDS & Aurora (Read Replicas, Multi-AZ), DynamoDB (provisioned vs. on-demand, DAX), ElastiCache (Redis vs. Memcached), Redshift |
+| **Networking** | CloudFront (CDN), Route 53 routing policies (Simple, Weighted, Latency, Failover, Geolocation), Global Accelerator, Direct Connect, VPN |
+| **Caching** | ElastiCache, DAX, CloudFront |
+| **Scalability** | Auto Scaling, ALB/NLB, Launch Templates, Lifecycle Hooks |
 
- Complete 100+ hands-on labs (provided by training program)
- Join study forums & discussion groups
- TAKE THE EXAM ✅
-Key Resources
-Resource	Type
-Practical DevSecOps	Official Training + Labs
-DevSecOps Roadmap	Visual Roadmap
-OWASP DevSecOps Guidelines	Framework
-Docker, Kubernetes, Terraform Docs	Tool Documentation
-🔷 PHASE 5: AI & Prompt Engineering Certifications
-⏱ Duration: 10–12 weeks | ~6–8 hrs/week
+### 🔑 Key Concepts to Master
 
-Step-by-Step Learning Path
-📘 Weeks 1–2: Build Prerequisites
+- **EBS Volume Types** — know IOPS and throughput characteristics for each type
+- **S3 Performance** — multipart upload, S3 Transfer Acceleration, byte-range fetches
+- **Route 53 Routing Policies** — understand all 6 policies and their use cases
+- **Caching Strategy** — when to use CloudFront vs. ElastiCache vs. DAX
 
- Brush up on Python basics (variables, functions, libraries)
- Learn: What is AI/ML, supervised vs. unsupervised learning
- Resource: Google's Crash Course on Python
-📘 Weeks 3–4: Generative AI Foundations
+---
 
- Study: What is Generative AI, LLMs, types of models
- Explore: Gemini, ChatGPT, Claude — understand differences
- Resource: Google's Generative AI Learning Path
-📘 Weeks 5–6: Complete Google AI Essentials 🎓
+## 🔷 Domain 4: Design Cost-Optimized Architectures (20%)
 
- Enroll: Google AI Essentials on Coursera
- Complete all modules & hands-on exercises
- Practice: Structured prompt writing for various use cases
- EARN CERTIFICATE ✅
-📘 Weeks 7–9: DeepLearning.AI Prompt Engineering 🎓
+| Area | Services / Concepts |
+| --- | --- |
+| **Pricing Models** | On-Demand, Reserved Instances, Spot Instances, Savings Plans, Dedicated Hosts |
+| **Right-Sizing** | Compute Optimizer, proper instance selection, database sizing |
+| **Storage Optimization** | S3 Storage Classes (Standard, IA, One Zone-IA, Glacier, Glacier Deep Archive, Intelligent-Tiering), Lifecycle Policies |
+| **Cost Tools** | AWS Cost Explorer, AWS Budgets, AWS Trusted Advisor, Cost & Usage Reports |
+| **Architectural Tradeoffs** | Serverless vs. always-on, Managed vs. self-managed, Multi-region vs. single-region |
+| **Resource Management** | Tagging strategies, automated cleanup, scheduled scaling |
 
- Enroll: ChatGPT Prompt Engineering for Developers
- Master: Zero-shot, one-shot, few-shot prompting
- Master: Chain-of-thought, iterative refinement techniques
- Build: A personal prompt portfolio (save best prompts & experiments)
- EARN CERTIFICATE ✅
-📘 Weeks 10–12: Advanced Practice & Portfolio
+### 🔑 Key Concepts to Master
 
- Take: IBM Generative AI: Prompt Engineering Basics (Coursera)
- Take: Vanderbilt's Prompt Engineering for ChatGPT (Coursera)
- Create mini-projects: Automated email writer, text summarizer, security report generator
- Join communities: Reddit r/PromptEngineering, AI Discord servers
-🔷 PHASE 6: CISSP – Certified Information Systems Security Professional
-⏱ Duration: 12–16 weeks | ~12–15 hrs/week
+- **EC2 Pricing Models** — when to use Reserved vs. Spot vs. On-Demand vs. Savings Plans
+- **S3 Storage Classes** — cost tiers and retrieval time for each class
+- **Serverless Cost Benefits** — pay-per-use model advantages for variable workloads
+- **Data Transfer Costs** — understand inter-region, inter-AZ, and internet egress pricing
 
-Exam Details
-Detail	Info
-Questions	100–150 (Adaptive CAT format for English)
-Duration	3 hours
-Passing Score	700/1000
-Cost	~$749 USD
-Prerequisite	5 years paid experience in 2+ of 8 domains
-The 8 CISSP Domains
-#	Domain
-1	Security and Risk Management
-2	Asset Security
-3	Security Architecture and Engineering
-4	Communication and Network Security
-5	Identity and Access Management
-6	Security Assessment and Testing
-7	Security Operations
-8	Software Development Security
-Week-by-Week Study Plan
-📘 Weeks 1–8: Domain Deep Dives (1 domain per week)
+---
 
- Week 1: Security & Risk Management
- Week 2: Asset Security
- Week 3: Security Architecture & Engineering
- Week 4: Communication & Network Security
- Week 5: Identity & Access Management
- Week 6: Security Assessment & Testing
- Week 7: Security Operations
- Week 8: Software Development Security
-💡 Pro Tip: Start with your weakest domain first to maximize improvement!
+## 📅 8-Week Study Roadmap
 
-📘 Weeks 9–10: Mixed Review & Mock Tests
+> ⏱ **Estimated Effort:** ~10–15 hours/week
 
- Take 2–3 full-length practice exams
- Identify & focus on weak areas
- Use flashcards for key concepts & terminology
-📘 Week 11: Intensive Revision
+---
 
- Join study groups (Discord, Reddit r/cissp, LinkedIn)
- Review high-yield topics
- Practice questions daily
-📘 Week 12: Final Prep & Exam
+### 📘 Week 1: Foundations & Assessment
 
- Final full-length mock exam
- Rest and mental preparation
- TAKE THE EXAM ✅
-Key Resources
-Resource	Type
-ISC² Official CISSP Study Guide	Textbook
-ISC² Official CISSP Practice Tests	Practice Questions
-ISC² Exam Prep Guide	Official Guide
-Cybrary / Pluralsight	Video Courses
-Boson Practice Exams	Premium Mock Tests
-📊 Complete Roadmap Summary Visual
-Month:  1    2    3    4    5    6    7    8    9   10   11   12   13   14   15-20
-        ├────────────┤
-        AWS Security Specialty
-                     ├─────────┤
-                     AZ-500 (Azure Security)
-                               ├──────────────────┤
-                               CCSP (ISC²)
-                                                   ├────────────┤
-                                                   DevSecOps CDP
-                                                                ├────────────┤
-                                                                AI & Prompt Eng.
-                                                                             ├──────────────┤
-                                                                             CISSP
-✅ Universal Tips for All Certifications
-Tip	Details
-🕐 Consistency > Intensity	1–2 hours daily beats 10-hour weekend cramming
-🖥️ Hands-on Labs Are King	Theory alone won't pass you — practice in real consoles
-📝 Take Notes	Build your own summary sheets per domain
-🧪 Practice Exams Early	Don't save them for the last week
-👥 Join Communities	Reddit, Discord, LinkedIn study groups accelerate learning
-📅 Book Your Exam Date Early	Having a deadline drives discipline
-🔄 Review Mistakes	Every wrong answer is a learning opportunity
-🏢 BMS Internal Support
-Don't forget to leverage BMS resources for your career development:
+```text
+🎯 Focus: AWS Fundamentals & Exam Orientation
+```
 
-MyGrowth@BMS Career Navigator — Get AI-recommended career paths & courses
-eLearnings & Online Trainings — BMS-curated learning content
-Cybersecurity KB — Internal cybersecurity resources
-LinkedIn Learning — BMS provides access for many of these courses!
-Sources:
+- [ ] Download and read the [official AWS SAA-C03 exam guide](https://docs.aws.amazon.com/pdfs/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.pdf)
+- [ ] Take a diagnostic practice test to identify weak areas
+- [ ] Study: AWS Global Infrastructure (Regions, AZs, Edge Locations)
+- [ ] Study: AWS Well-Architected Framework (5 Pillars)
+- [ ] Study: Shared Responsibility Model
+- [ ] Set up an [AWS Free Tier](https://aws.amazon.com/free/) account for hands-on labs
+- [ ] Enroll in a video course (Stephane Maarek or Adrian Cantrill recommended)
 
-AWS Security Specialty Study Guide (GitHub)
-Preporato - AWS SCS-C03 Guide
-Microsoft Learn - AZ-500 Study Guide
-ISC² CCSP Self-Study Resources
-ExamCert - CCSP Study Plan 2026
-Practical DevSecOps Roadmap
-ISC² CISSP Exam Action Plan
-Google AI Essentials
-DeepLearning.AI - Prompt Engineering for Developers
+---
+
+### 📘 Week 2: Compute & Storage
+
+```text
+🎯 Focus: EC2, S3, EBS, EFS — Core Building Blocks
+```
+
+- [ ] Deep dive: EC2 (instance types, pricing, AMIs, user data, metadata)
+- [ ] Study: Auto Scaling Groups, Elastic Load Balancing (ALB, NLB)
+- [ ] Study: S3 (storage classes, lifecycle, versioning, replication, encryption)
+- [ ] Study: EBS (volume types, snapshots), EFS, Instance Store
+- [ ] Study: Storage Gateway, Snow Family (basics)
+- [ ] 🖥️ **Hands-on:** Launch EC2 instances, configure S3 buckets, attach EBS volumes
+- [ ] 🧪 Practice: 30+ domain-specific questions
+
+---
+
+### 📘 Week 3: Networking & VPC
+
+```text
+🎯 Focus: VPC Deep Dive, DNS, Content Delivery
+```
+
+- [ ] Deep dive: VPC (subnets, route tables, Internet Gateway, NAT Gateway)
+- [ ] Study: Security Groups vs. NACLs, VPC Peering, VPC Endpoints, Transit Gateway
+- [ ] Study: Route 53 (all routing policies, DNS concepts, health checks)
+- [ ] Study: CloudFront (distributions, origins, caching behavior)
+- [ ] Study: Direct Connect, VPN, AWS PrivateLink, Global Accelerator
+- [ ] 🖥️ **Hands-on:** Build a multi-tier VPC from scratch with public/private subnets
+- [ ] 🧪 Practice: 30+ domain-specific questions
+
+---
+
+### 📘 Week 4: Security & Identity ⚠️
+
+```text
+🎯 Focus: IAM, Encryption, Monitoring — 30% of the Exam!
+```
+
+- [ ] Deep dive: IAM (users, groups, roles, policies, permission boundaries)
+- [ ] Study: Identity Federation (SAML, Cognito, IAM Identity Center)
+- [ ] Study: KMS (CMKs, key rotation, grants), CloudHSM, ACM
+- [ ] Study: Encryption at rest & in transit across all services
+- [ ] Study: WAF, Shield, GuardDuty, Macie, Inspector
+- [ ] Study: AWS Config, CloudTrail, Security Hub
+- [ ] 🖥️ **Hands-on:** Create IAM policies with least privilege, enable MFA, configure KMS keys
+- [ ] 🧪 Practice: 50+ security domain questions (this is 30% of the exam!)
+
+---
+
+### 📘 Week 5: Databases
+
+```text
+🎯 Focus: RDS, Aurora, DynamoDB, Caching Strategies
+```
+
+- [ ] Study: RDS (Multi-AZ, Read Replicas, encryption, automated backups, restore)
+- [ ] Study: Aurora (serverless v2, global databases, replicas, cloning)
+- [ ] Study: DynamoDB (partition keys, sort keys, Global Tables, DAX, streams, on-demand vs provisioned)
+- [ ] Study: ElastiCache (Redis vs. Memcached — know the differences!)
+- [ ] Study: Redshift, DocumentDB, Neptune, QLDB (basics)
+- [ ] 🖥️ **Hands-on:** Deploy RDS Multi-AZ, create DynamoDB tables, configure ElastiCache
+- [ ] 🧪 Practice: 30+ domain-specific questions
+
+---
+
+### 📘 Week 6: High Availability, Serverless & Application Integration
+
+```text
+🎯 Focus: DR Strategies, Lambda, Decoupling Patterns
+```
+
+- [ ] Study: DR strategies (Backup/Restore, Pilot Light, Warm Standby, Active-Active)
+- [ ] Study: Lambda (event sources, concurrency, layers, destinations)
+- [ ] Study: API Gateway (REST vs HTTP, throttling, caching, stages)
+- [ ] Study: Step Functions, AppSync (basics)
+- [ ] Study: SQS (Standard vs FIFO), SNS, EventBridge (decoupling patterns)
+- [ ] Study: ECS, EKS, Fargate (task definitions, services, basics)
+- [ ] Study: CloudWatch (metrics, alarms, logs, dashboards), CloudFormation, X-Ray
+- [ ] 🖥️ **Hands-on:** Build a serverless API (Lambda + API Gateway + DynamoDB)
+- [ ] 🧪 Practice: 30+ domain-specific questions
+
+---
+
+### 📘 Week 7: Cost Optimization & Mixed Review
+
+```text
+🎯 Focus: Pricing Models, Cost Tools, Full Practice Exams
+```
+
+- [ ] Study: EC2 pricing models (On-Demand, Reserved, Spot, Savings Plans, Dedicated)
+- [ ] Study: S3 storage class optimization, lifecycle policies, Intelligent-Tiering
+- [ ] Study: Cost Explorer, Budgets, Trusted Advisor, Compute Optimizer
+- [ ] Study: Data transfer pricing, architectural tradeoffs for cost
+- [ ] Study: AWS Organizations, Consolidated Billing, SCPs
+- [ ] 🧪 Take **2 full-length practice exams** (65 questions each, timed at 130 min)
+- [ ] 📝 Identify and deep-review all weak areas
+- [ ] 📝 Create personal cheat sheets for each domain
+
+---
+
+### 📘 Week 8: Final Prep & Exam 🎯
+
+```text
+🎯 Focus: Final Review, Mock Exams, EXAM DAY
+```
+
+- [ ] Re-review the AWS Well-Architected Framework whitepaper
+- [ ] Re-review the Disaster Recovery whitepaper
+- [ ] Focus on your weakest domains with targeted practice questions
+- [ ] 🧪 Take **1–2 more full-length mock exams** under strict timed conditions
+- [ ] Final review of key services cheat sheets
+- [ ] Review all flagged/bookmarked wrong answers from previous practice tests
+- [ ] Rest and mental preparation (day before exam)
+- [ ] **🎉 TAKE THE EXAM ✅**
+
+---
+
+## 🛠️ Essential AWS Services Cheat Sheet
+
+| Category | Must-Know Services |
+| --- | --- |
+| **Compute** | EC2, Lambda, ECS, EKS, Fargate, Elastic Beanstalk |
+| **Storage** | S3, EBS, EFS, FSx, Storage Gateway, Snow Family, AWS Backup |
+| **Database** | RDS, Aurora, DynamoDB, ElastiCache, Redshift, DocumentDB |
+| **Networking** | VPC, CloudFront, Route 53, Direct Connect, Global Accelerator, Transit Gateway, PrivateLink |
+| **Security** | IAM, KMS, CloudHSM, WAF, Shield, GuardDuty, Macie, Inspector, CloudTrail, Config, Security Hub |
+| **Integration** | SQS, SNS, EventBridge, API Gateway, Step Functions, AppSync |
+| **Monitoring** | CloudWatch, CloudTrail, AWS Config, X-Ray |
+| **Cost** | Cost Explorer, Budgets, Trusted Advisor, Compute Optimizer, Savings Plans |
+| **Migration** | DMS, Snow Family, AWS Migration Hub, Application Discovery Service |
+| **Management** | CloudFormation, Systems Manager, Organizations, Control Tower |
+| **Developer** | CodePipeline, CodeBuild, CodeDeploy (basics) |
+
+---
+
+## 📚 Recommended Resources
+
+### 🎥 Video Courses
+
+| Resource | Platform | Notes |
+| --- | --- | --- |
+| [Stephane Maarek's SAA-C03 Course](https://www.udemy.com/) | Udemy | ⭐ Top-rated, most popular |
+| [Adrian Cantrill's SAA Course](https://learn.cantrill.io/) | cantrill.io | ⭐ Deep dives, excellent labs |
+| [Neal Davis SAA Course](https://www.udemy.com/) | Udemy | Concise and well-structured |
+
+### 🧪 Practice Exams
+
+| Resource | Platform | Notes |
+| --- | --- | --- |
+| [Tutorial Dojo Practice Exams](https://tutorialsdojo.com/) | TutorialsDojo | ⭐ Closest to real exam |
+| [Whizlabs Practice Tests](https://www.whizlabs.com/) | Whizlabs | Good variety of questions |
+| [MeasureUp Practice Tests](https://www.measureup.com/) | MeasureUp | Premium quality |
+
+### 📖 Official AWS Resources
+
+| Resource | Type |
+| --- | --- |
+| [AWS Skill Builder](https://skillbuilder.aws/) | Free Training & Labs |
+| [AWS Well-Architected Labs](https://wellarchitectedlabs.com/) | Hands-on Labs |
+| [AWS Whitepapers](https://aws.amazon.com/whitepapers/) | Must-Read Documents |
+| [AWS Free Tier](https://aws.amazon.com/free/) | Hands-on Practice |
+| [Official SAA-C03 Exam Guide (PDF)](https://docs.aws.amazon.com/pdfs/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.pdf) | Exam Blueprint |
+| [AWS FAQ Pages](https://aws.amazon.com/faqs/) | Quick Reference |
+
+### 📄 Must-Read Whitepapers
+
+| Whitepaper | Why It Matters |
+| --- | --- |
+| AWS Well-Architected Framework | Covers all 5 pillars — exam is based on this |
+| Disaster Recovery of Workloads on AWS | DR strategies are heavily tested |
+| AWS Security Best Practices | Supports the 30% Security domain |
+| Architecting for the Cloud: Best Practices | Core architectural patterns |
+
+---
+
+## ✅ Tips for Success
+
+| # | Tip | Details |
+| --- | --- | --- |
+| 🎯 | **Prioritize Domain 1** | Security is 30% of the exam — master it first |
+| 🖥️ | **Hands-on Labs Are King** | Build real architectures in the AWS Console — theory alone won't pass you |
+| 🧠 | **Think Like an Architect** | The exam tests *decision-making*, not memorization — always ask "Why this service?" |
+| 🧪 | **Practice Exams Early** | Start practice tests by Week 5 — don't wait until the last week |
+| 📖 | **Read the Whitepapers** | Well-Architected Framework & Disaster Recovery whitepapers are high-yield |
+| 📅 | **Book Your Exam Date Early** | A fixed deadline creates accountability and discipline |
+| 🔄 | **Review Every Wrong Answer** | Understand *why* the right answer is right and *why* yours was wrong |
+| ⏱️ | **Time Management** | ~2 min/question on exam day — flag tough ones and come back |
+| 🕐 | **Consistency > Intensity** | 1–2 hours daily beats 10-hour weekend cramming |
+| 👥 | **Join Communities** | Reddit r/AWSCertifications, Discord, LinkedIn study groups accelerate learning |
+| 📝 | **Take Your Own Notes** | Build personal summary sheets — the act of writing reinforces memory |
+| 🔀 | **Understand "Why"** | Don't just memorize — understand *why* one architecture is better than another |
+
+---
+
+## 📈 Roadmap Timeline Visual
+
+```text
+Week:  1       2       3       4       5       6       7       8
+       ├───────┤
+       Foundations & Assessment
+               ├───────┤
+               Compute & Storage
+                       ├───────┤
+                       Networking & VPC
+                               ├───────┤
+                               Security & Identity ⚠️ (30%)
+                                       ├───────┤
+                                       Databases
+                                               ├───────┤
+                                               HA, Serverless & Integration
+                                                       ├───────┤
+                                                       Cost Optimization & Review
+                                                               ├───────┤
+                                                               Final Prep & EXAM ✅
+```
+
+```text
+📊 Study Effort Distribution (Recommended)
+
+Security & Identity    ████████████████████████████████████████  ~25% of study time
+Networking & VPC       ██████████████████████████████            ~18% of study time
+Compute & Storage      ██████████████████████████                ~16% of study time
+Databases              ████████████████████████                  ~14% of study time
+HA & Serverless        ██████████████████████                    ~12% of study time
+Cost Optimization      ████████████████                          ~10% of study time
+Foundations            ██████████                                ~5% of study time
+```
+
+---
+
+## 🏢 BMS Internal Support
+
+> If you're a BMS colleague, leverage these internal resources for your career development:
+
+| Resource | Description |
+| --- | --- |
+| **MyGrowth@BMS Career Navigator** | AI-recommended career paths & courses |
+| **eLearnings & Online Trainings** | BMS-curated learning content |
+| **LinkedIn Learning** | BMS provides access for many certification-related courses |
+| **Cybersecurity KB** | Internal cybersecurity resources |
+| **IT Service Desk** | Support for accessing learning platforms |
+
+---
+
+## 📄 Sources
+
+- [AWS Official SAA-C03 Exam Guide (PDF)](https://docs.aws.amazon.com/pdfs/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.pdf)
+- [Preporato - SAA-C03 Domain Breakdown 2026](https://preporato.com/certifications/amazon/solutions-architect-associate/articles/aws-saa-c03-exam-domains-complete-breakdown-2026)
+- [DEV.to - SAA-C03 Syllabus & Study Guide 2025](https://dev.to/skillboosttrainer/aws-solutions-architect-syllabus-saa-c03-exam-domains-topics-study-guide-2025-update-3ih7)
+- [DEV.to - Complete Study Guide for SAA-C03](https://dev.to/franciscojeg78/complete-study-guide-for-aws-certified-solutions-architect-associate-saa-c03-2c6n)
+- [AWS Learning Zone - Complete Roadmap 2026](https://awslearningzone.com/complete-roadmap-to-become-an-aws-certified-solutions-architect-associate-in-2026/)
+- [StudyTech - 6-Week SAA-C03 Guide](https://studytech.ai/blog/how-to-pass-aws-solutions-architect-associate-6-weeks)
+- [CertStud - 30-Day SAA-C03 Plan](https://certstud.com/blog/aws-solutions-architect-study-plan-30-day-roadmap-2025)
+
+---
+
+## 📝 License
+
+This study guide is for personal and educational use. AWS, Amazon Web Services, and all related logos are trademarks of Amazon.com, Inc.
+
+---
+
+> **⭐ If you found this helpful, star this repo and share it with your study group!**
+>
+> **Good luck on your SAA-C03 exam! 🚀**
